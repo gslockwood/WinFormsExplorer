@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WinFormsExplorer", "WinFormsExplorer\WinFormsExplorer.csproj", "{DAD0CFA4-97CC-4D0B-84DD-8638651691D8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DAD0CFA4-97CC-4D0B-84DD-8638651691D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAD0CFA4-97CC-4D0B-84DD-8638651691D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAD0CFA4-97CC-4D0B-84DD-8638651691D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DAD0CFA4-97CC-4D0B-84DD-8638651691D8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C58AEED5-2FE7-4A62-8002-1C6AEFC6C3DC}
+	EndGlobalSection
+EndGlobal
